@@ -1,0 +1,16 @@
+streamlit
+pillow
+pytesseract
+pandas
+opencv-python
+numpy
+dateparser
+scikit-learn
+matplotlib
+joblib
+bcrypt
+python-dotenv
+email-validator
+twilio
+apscheduler
+pymongo   
